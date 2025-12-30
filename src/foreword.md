@@ -23,6 +23,14 @@ application platform (e.g. POSIX).
 > This documentation is a work in progress. Pages indicated with "🔸" in the
 > sidebar are stubs.
 
+## Community
+
+The source code, bug tracker, and mailing lists for Hermes are available [on
+SourceHut](https://sr.ht/~sircmpwn/ares/).
+
+We meet in #ares on [Libera Chat](https://libera.chat) to collaborate and
+discuss Hermes development.
+
 ## High-level design
 
 The high-level design of Hermes is to a certain extent inspired by the design of
