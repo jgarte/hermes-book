@@ -4,7 +4,7 @@
 
 - [System design](./design/index.md)
   - [Memory management](./design/memory.md)
-  - [Capability spaces 🔸](./design/cspace.md)
+  - [Capability spaces](./design/cspace.md)
   - [Address spaces 🔸](./design/vspace.md)
   - [Tasks 🔸](./design/tasks.md)
   - [Interprocess Communication 🔸](./design/ipc.md)
@@ -42,3 +42,4 @@
     - [IOPort 🔸](./capabilities/ioport.md)
     - [IRQControl 🔸](./capabilities/irqcontrol.md)
     - [IRQ 🔸](./capabilities/irq.md)
+- [Examples 🔸](./examples/index.md)
