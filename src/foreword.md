@@ -20,7 +20,8 @@ application platform (e.g. POSIX).
 [Helios](https://git.sr.ht/~sircmpwn/helios) microkernel.*
 
 > [!IMPORTANT]
-> This documentation is a work in progress.
+> This documentation is a work in progress. Pages indicated with "🔸" in the
+> sidebar are stubs.
 
 ## High-level design
 
