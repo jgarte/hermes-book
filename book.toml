@@ -2,3 +2,6 @@
 title = "Hermes"
 authors = ["Drew DeVault"]
 language = "en"
+
+[output.html]
+additional-css = ["css/custom.css"]
