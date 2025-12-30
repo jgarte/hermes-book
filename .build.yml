@@ -1,0 +1,18 @@
+image: alpine/latest
+packages:
+- mdbook
+- hut
+oauth: pages.sr.ht/PAGES:RW
+sources:
+- https://git.sr.ht/~sircmpwn/hermes-book
+tasks:
+- build: |
+    cd hermes-book
+    mdbook build
+- publish: |
+    cd hermes-book
+    if [ "$BUILD_SUBMITTER" = "hub.sr.ht" ]
+    then
+        complete-build
+    fi
+    hut pages publish -d hermes.ares-os.org ./book/
