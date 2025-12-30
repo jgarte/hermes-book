@@ -23,6 +23,32 @@ kernel source tree.
 | caddr | 32-bit capability address |
 | ctype | 8-bit capability type     |
 
+## Capability types
+
+| ID | Type                                            | Description            |
+|----|-------------------------------------------------|------------------------|
+| 0  | [NULL](../capabilities/null.md)                 | Empty capability slot  |
+| 1  | [MEMORY](../capabilities/memory.md)             | General-purpose memory |
+| 2  | [CSPACE](../capabilities/cspace.md)             | Capability space       |
+| 3  | [VSPACE](../capabilities/vspace.md)             | Virtual address space  |
+| 4  | [TASK](../capabilities/task.md)                 | Schedulable task       |
+| 5  | [PAGE](../capabilities/page.md)                 | Page of memory         |
+| 6  | [NOTIFICATION](../capabilities/notification.md) | IPC notification       |
+| 7  | [ENDPOINT](../capabilities/endpoint.md)         | IPC endpoint           |
+| 8  | [REPLY](../capabilities/reply.md)               | IPC reply              |
+
+### x86\_64 specific
+
+| ID | Type                                        | Description                  |
+|----|---------------------------------------------|------------------------------|
+| 9  | [PDPT](../capabilities/pdpt.md)             | Page-directory pointer table |
+| 10 | [PD](../capabilities/pd.md)                 | Page directory               |
+| 11 | [PT](../capabilities/pt.md)                 | Page table                   |
+| 12 | [IOCONTROL](../capabilities/iocontrol.md)   | I/O control                  |
+| 13 | [IOPORT](../capabilities/ioport.md)         | I/O port                     |
+| 14 | [IRQCONTROL](../capabilities/irqcontrol.md) | IRQ control                  |
+| 15 | [IRQ](../capabilities/irq.md)               | IRQ                          |
+
 ## x86\_64 ABI
 
 The x86\_64 syscall ABI is based on the [System-V ABI][system-v]. All arguments
