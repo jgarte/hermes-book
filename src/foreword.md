@@ -19,6 +19,9 @@ application platform (e.g. POSIX).
 *Hermes is designed to replace its predecessor, the
 [Helios](https://git.sr.ht/~sircmpwn/helios) microkernel.*
 
+> [!IMPORTANT]
+> This documentation is a work in progress.
+
 ## High-level design
 
 The high-level design of Hermes is to a certain extent inspired by the design of

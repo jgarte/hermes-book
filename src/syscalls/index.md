@@ -111,7 +111,7 @@ The following error codes are defined:
 | 7    | ENOENT      | A required resource does not exist.                      |
 | 8    | EBUSY       | A required resource is currently in use.                 |
 | 9    | ENOTSUP     | The requested operation is not supported.                |
-| 10   | ENOSYS      | Invalid syscall.                                         |
+| 10   | ENOSYS      | Invalid syscall or function.                             |
 | 11   | EFAULT      | Use of invalid address.                                  |
 | 12   | EL1PT       | VSpace mapping is missing a required level 1 page table. |
 | 13   | EL2PT       | VSpace mapping is missing a required level 2 page table. |
